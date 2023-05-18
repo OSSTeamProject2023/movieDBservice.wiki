@@ -18,5 +18,5 @@
 
 <h1> 4. 회고 </h1>
 <ul>
-<li><a href="https://github.com/OSSTeamProject2023/movieDBservice/wiki/📝REMEMBERENCE"> 회고</a></li>
+<li><a href="https://github.com/OSSTeamProject2023/movieDBservice/wiki/📝REMEMBERANCE"> 회고</a></li>
 </ul>
